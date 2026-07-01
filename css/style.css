@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+img{
+max-width: 100%;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    
+}
+/* in card if we put bgc to delete the color */
+/* img{
+    display: block;
+} */
+
+
+/* HOME SECTION START HERE */
+/* header sec start here */
+header{
+    background-color: #ffffff;
+    height: 7vh;
+}
+
+header .container{
+display: flex;
+justify-content: space-between;
+padding-top:1rem;
+}
+ header .container h3 , a{
+    color: rgba(0, 0, 0, 0.545);
+
+}
+header .container nav{
+    display: flex;
+    gap: 2rem;
+}
+.main {
+background: #3F5EFB;
+background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    height: 25vh;
+align-content: center;
+}
+.main .container{
+    justify-items: center;
+color: aliceblue;
+}
+
+/* header sec end here */
+/* about sec start here */
+.about_us{
+    padding-top: 6rem;
+text-align: center;
+}
+
+.about_us .container{
+    justify-items: center;
+
+}
+/* about sec end here */
+/* cards sec start here */
+
+.cards .container{
+    padding: 4rem;
+    display: flex;
+    justify-content: space-between;
+}
+.cards .container .card{
+    width: 33%;
+    text-align: center;
+}
+.cards .container .card img{
+   max-width: 100%;
+}
+.cards .container .card h3{
+    padding-top: 1rem;
+}
+/* cards sec end here */
+
+/* footer sec start here */
+
+footer{
+    text-align: center;
+    align-content: center;
+    height: 6vh;
+    background-color: rgba(112, 128, 144, 0.119);
+}
+.primary_name{
+    color: rgba(255, 0, 0, 0.759);
+}
+
+/* footer sec end here */
+
+/* HOME SECTION END HERE */
+
+
+
+
+/* PROFILE PAGE START HERE*/
+.brother{
+    padding: 3rem 0;
+}
+.Mohammed_Sublaq{
+    margin: auto;
+    max-width: 150px;
+        max-height: 150px;
+
+    border-radius: 50%;
+    overflow: hidden;
+    padding-bottom: 2rem;
+}
+.profile .container h2{
+    padding : 2rem 0;
+}
+.brother .container h4{
+    padding-bottom: 2rem;
+}
+.brother .container{
+    justify-items: center;
+}
+
+table {
+      border-collapse: collapse;
+      width: 500px;
+      background-color: white;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+
+    thead {
+      background-color: #333;
+      color: white;
+    }
+
+    tbody {
+      background-color: white;
+      color: black;
+    }
+
+/* PROFILE PAGE END HERE*/
+
+
+
+
+/* CONTACT PAGE START HERE*/
+
+
+/* form sec */
+form input , textarea , .send{
+    width: 100%;
+    padding: 0.5rem 1rem ;
+    margin-top: 1rem;
+    
+}
+textarea{
+    height: 100px;
+}
+.send{
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    background-color: #FC466B;
+}
+
+
+.form_sec{
+    padding-top: 4rem;
+    padding-bottom:  5rem;
+}
+
+/* CONTACT PAGE END HERE*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .card{
+    overflow: hidden;
+
+    border-radius: 20px;
+    text-align: center;
+    padding: 2px;
+    width: 300px;
+    border: 2px solid #89171715;
+    box-shadow: 0 0 10px #000;
+    background-color: rgba(217, 213, 206, 0.585);
+}
+
+h2{
+    margin-top: 2rem;
+    color: #000000a5;
+
+}
+p{
+    margin-top: 2rem;
+    color: #0000005a;
+}
+i{
+    color: #0000005a;
+    padding: 1rem;
+    font-size: 32px;
+}
+.links{
+    margin-top: 1.5rem;
+}
+.Contact a{
+    display: inline-block;
+    padding: 10px 60px;
+    background-color: #0000005a;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+}
+.Contact{
+    padding-bottom: 1rem;
+}
+.container{
+    
+}
+section{
+    width: 80%;
+    margin: auto;
+    display: flex;
+   justify-content: space-between;
+   padding-top: 3rem;
+} */
